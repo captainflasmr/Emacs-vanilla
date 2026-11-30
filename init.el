@@ -1045,9 +1045,8 @@ On Windows the command is run through bash (from PortableGit) since
                (window-height . 0.4)))
 (add-to-list 'display-buffer-alist
              '("\\` ?\\*eldoc.*\\*\\'"
-               (display-buffer-in-side-window)
-               (side . right)
-               (slot . 0)
+               (display-buffer-in-direction)
+               (direction . right)
                (window-width . 0.35)
                (preserve-size . (t . nil))
                (inhibit-same-window . t)))
