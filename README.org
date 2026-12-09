@@ -1823,6 +1823,8 @@ Native source-block fontification is on by default.  Large literate files can le
 ;;
 ;; -> org-core
 ;;
+;; Load the Markdown export backend so `C-c C-e m' is available by default.
+(require 'ox-md)
 (setq org-table-convert-region-max-lines 9999)
 ;; `org-src-tab-acts-natively' defaults to t on Org 9.4+/Emacs 28; keep
 ;; it for 27.2.

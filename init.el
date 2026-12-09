@@ -1102,6 +1102,8 @@ On Windows the command is run through bash (from PortableGit) since
 ;;
 ;; -> org-core
 ;;
+;; Load the Markdown export backend so `C-c C-e m' is available by default.
+(require 'ox-md)
 (setq org-table-convert-region-max-lines 9999)
 ;; `org-src-tab-acts-natively' defaults to t on Org 9.4+/Emacs 28; keep
 ;; it for 27.2.
